@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC calcular</title>
+    <link rel="stylesheet" href="estilização/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+       <h1>Calcular IMC</h1>
+       <br>
+       
+        <!-- formulário -->
+        
+        <!--box-peso-->
+        <div class="peso">
+            <h1>Peso</h1>
+            <div class="inputPeso">
+                <input type="number" placeholder="peso(kg)" required id="peso">
+                <i class="fa-solid fa-weight-scale"></i>
+            </div>
+        </div>
+        <div class="altura">
+            <h1>Altura</h1>
+            <div class="inputAltura">
+                <input type="number" placeholder="altura(m)" required id="altura">
+                <i class="fa-solid fa-ruler"></i>
+            </div>
+        </div>
+        <br>
+        <h1 id="resultado"></h1>
+            <button onclick="calcularIMC()">Calcular</button>
+        
+    </div>
+</body>
+<script src="JavaScript/script.js"></script>
+</html>
